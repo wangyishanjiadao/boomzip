@@ -1,0 +1,7 @@
+﻿  boomzip.cpp
+D:\vs and code\boomzip\boomzip\boomzip.cpp(284,52): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\vs and code\boomzip\boomzip\boomzip.cpp(299,16): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\vs and code\boomzip\boomzip\boomzip.cpp(307,83): warning C4267: “+=”: 从“size_t”转换到“uint32_t”，可能丢失数据
+D:\vs and code\boomzip\boomzip\boomzip.cpp(308,78): warning C4267: “+=”: 从“size_t”转换到“uint32_t”，可能丢失数据
+D:\vs and code\boomzip\boomzip\boomzip.cpp(315,34): warning C4267: “+=”: 从“size_t”转换到“uint32_t”，可能丢失数据
+  boomzip.vcxproj -> D:\vs and code\boomzip\x64\Debug\boomzip.exe
